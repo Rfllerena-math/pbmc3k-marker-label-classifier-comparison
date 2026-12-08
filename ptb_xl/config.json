@@ -1,0 +1,28 @@
+{
+  "train": {
+    "data_dir": "data/ptb-xl",
+    "output_dir": "results",
+    "epochs": 10,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "device": "mps"
+  },
+  "denoise": {
+    "data_dir": "data/ptb-xl",
+    "output_dir": "results/denoising",
+    "noise_std": 0.1,
+    "epochs": 5,
+    "batch_size": 16,
+    "max_band_samples": 12000,
+    "estimators": 30,
+    "available_only": false,
+    "max_records_per_split": null,
+    "device": "mps"
+  },
+  "classify_logistic": {
+    "data_dir": "data/ptb-xl",
+    "output_dir": "results/logistic_classification",
+    "available_only": false,
+    "max_records_per_split": null
+  }
+}
